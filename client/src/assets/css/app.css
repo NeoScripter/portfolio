@@ -623,11 +623,11 @@ h5 {
         1fr;
 
     /* lg */
-    @media screen and (min-width: 1024px) {
+    @media screen and (min-width: 64rem) {
         --padding: 1rem;
     }
     /* xl */
-    @media screen and (min-width: 1280px) {
+    @media screen and (min-width: 80rem) {
         --padding: 8rem;
     }
 }
@@ -651,11 +651,11 @@ h5 {
     --mb-src: '';
     background-image: var(--mb-src);
 
-    @media screen and (min-width: 496px) {
+    @media screen and (min-width: 31.25rem) {
         background-image: var(--tb-src);
     }
 
-    @media screen and (min-width: 896px) {
+    @media screen and (min-width: 64rem) {
         background-image: var(--dk-src);
     }
 }

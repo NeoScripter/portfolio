@@ -5,7 +5,7 @@ const isBrowser = typeof window !== 'undefined';
 export type LocaleType = 'en' | 'ru';
 
 export const locale = signal<LocaleType>(
-    isBrowser ? (localStorage.getItem('locale') as 'en' | 'ru') || 'ru' : 'ru',
+    isBrowser ? (localStorage.getItem('locale') as 'en' | 'ru') || 'en' : 'en',
 );
 
 export const prefersRussian = () =>
