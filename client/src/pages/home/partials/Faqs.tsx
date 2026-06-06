@@ -43,7 +43,7 @@ const Faqs = () => {
     return (
         <AppSection>
             <SecondaryHeading>
-                {locale.value === 'en' ? 'Часто задаваемые вопросы' : 'FAQs'}
+                {locale.value === 'ru' ? 'Часто задаваемые вопросы' : 'FAQs'}
             </SecondaryHeading>
 
             <div>
