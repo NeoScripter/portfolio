@@ -96,7 +96,6 @@ class ConsoleController
             $user->save();
 
             cli_echo("User created successfully!");
-            cli_echo("   ID: {$user->id}");
             cli_echo("   Name: $name");
             cli_echo("   Email: $email");
         } catch (\Exception $e) {

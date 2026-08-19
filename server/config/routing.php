@@ -2,13 +2,15 @@
 
 use Support\JwtHandler;
 
+$f3 = \Base::instance();
 $f3->route('GET /api/seed [cli]', 'seeders\Seeder->run');
 $f3->route('GET /api/@action [cli]', 'Http\Controllers\ConsoleController->@action');
 
+$routes = $f3->get('ROUTES');
 $taken = [];
 
 array_walk_recursive(
-    $f3->get('ROUTES'),
+    $routes,
     function ($val) use (&$taken) {
         if (is_string($val)) {
             $taken[] = $val;
