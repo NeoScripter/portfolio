@@ -82,7 +82,7 @@ const AppHeader: FC<{ className?: string }> = ({ className }) => {
         <header
             inert={showModal.value}
             class={cn(
-                'sticky inset-x-0 top-0 isolate z-10 -mt-[100%] h-fit',
+                'sticky inset-x-0 top-0 isolate z-10 -mt-[100%]',
                 isBelowPadding ? 'md:top-0' : 'md:top-4',
                 isBelowHero && 'full-bleed',
                 {
